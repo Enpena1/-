@@ -4,7 +4,7 @@ int main() {
 
     int i = 1, r = 3;
 
-    prinf("%d", i, r);
+    printf("%d", i, r);
     
     return 0;
 
